@@ -67,8 +67,10 @@ def load_content():
     for line in (ROOT / "curation" / "content.tsv").read_text(encoding="utf-8").splitlines():
         if not line.strip() or line.startswith("#"):
             continue
-        path, sn, pn, sev, note, skip = line.split("|")
-        c[(path, int(sn), int(pn))] = {"severity": sev, "note": note or None, "skip_summary": skip or None}
+        path, sn, pn, sev, text, skip = line.split("|")
+        # high parts carry a full grown-up note; medium parts a one-line heads-up (approved by John, Nov 26, 2026)
+        c[(path, int(sn), int(pn))] = {"severity": sev, "note": (text or None) if sev == "high" else None,
+                                       "heads_up": (text or None) if sev == "medium" else None, "skip_summary": skip or None}
     return c
 
 def build():
@@ -79,7 +81,7 @@ def build():
         bk = BOOKS[key]; ids = []
         for p in parts(key):
             k = (key, p["story_no"], p["part"]); used.add(k)
-            c = content.get(k, {"severity": "none", "note": None, "skip_summary": None})
+            c = content.get(k, {"severity": "none", "note": None, "heads_up": None, "skip_summary": None})
             pid = "%s-%02d-%d" % (key, p["story_no"], p["part"])
             plan_parts.append({
                 "id": pid, "path": key, "book": bk["title"], "story_no": p["story_no"],
@@ -129,12 +131,12 @@ def build():
             "severity_levels": {
                 "none": "nothing flagged",
                 "low": "a fight, a threat or a monster told in passing, with nobody badly hurt on the page",
-                "medium": "a note for the grown-up first: a death, a killing, a cruel trick or a frightening punishment",
-                "high": "a note first, then the part waits for Read it; can be skipped with a one-line summary",
+                "medium": "a one-line heads-up for the grown-up first: a death, a killing, a cruel trick or a frightening punishment",
+                "high": "a full grown-up note first, then the part waits for Read it; can be skipped with a one-line summary",
                 "no": "never shown; left out of the plan (none in this plan)",
             },
             "severity_counts": counts, "excluded": [],
-            "content_notes": "Omega Home Library skip-list pattern (approved by John Bianchi, Nov 26, 2026): a note before every medium and high part; high parts wait for Read it; families may skip high parts with a one-line summary; parts marked no never appear.",
+            "content_notes": "Omega Home Library skip-list pattern (approved by John Bianchi, Nov 26, 2026): a full grown-up note before every high part and a one-line heads-up before every medium part (John, Nov 26, 2026); high parts wait for Read it; families may skip high parts with a one-line summary; parts marked no never appear.",
             "review_method": "Every part was scanned for a list of violence, death and romance words, and then all 83 parts were read in full, line by line, with a recorded verdict for each in curation/full-read.tsv.",
             "standards_note": "Each reading supports practice toward the listed Common Core reading standards through the named activity. Not accredited, and not a replacement for any state requirement. Text is in plans/standards.json.",
             "activities": ACTIVITIES,

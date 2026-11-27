@@ -24,7 +24,7 @@ A bot loads `plans/myths-and-legends.json` and `plans/standards.json` from `http
 
 - `parts` (83): `id` (path, story number, part number), `path` (greek or norse), `book`, `story_no`, `story`, `part`, `parts`, `sections` (the book's own section headings in this part), `words`, `minutes` (words at 150 a minute, at least 5), `text`, `story_ends`, `content`, `source` and `standards`.
 - Parts are at most about 1,500 words and are split only at paragraph breaks, keeping the book's section headings in place.
-- `content`: `severity` (none, low, medium, high), `note` (a short note for grown-ups, shown before medium and high parts) and, for high parts, `skip_summary`. No part is left out.
+- `content`: `severity` (none, low, medium, high), `note` (a full note for grown-ups, shown before high parts), `heads_up` (one line for grown-ups, shown before medium parts) and, for high parts, `skip_summary`. No part is left out.
 - `orders`: `greek_first`, `norse_first` and `turns` (a whole Greek story, then a whole Norse story).
 - `standards`: Common Core reading codes the tell-back and story-end questions support practice toward. Text and the required copyright notice are in `plans/standards.json`. Not accredited, and not a replacement for any state requirement.
 - `meta.next_shelf`: bots suggested for later. A `link` of null means that bot isn't published yet, and the bot leaves it off the card.
@@ -34,7 +34,7 @@ Story text is copied word for word. The build drops only illustration captions a
 ## Files
 
 - `plans/`: the plan and `standards.json`.
-- `curation/content.tsv`: the content review: severity, note and skip summary for each part that needs one.
+- `curation/content.tsv`: the content review: severity, the high-part note or medium-part heads-up, and skip summary for each part that needs one.
 - `scripts/parse.py` splits each book into stories, sections and paragraphs. `scripts/parts.py` groups them into read-aloud parts. `scripts/scan.py` lists paragraphs with words worth a second look, for review. `scripts/build.py --fetch` downloads the sources into `./src` and rebuilds `plans/` (standard library only).
 - `scripts/check_links.py` checks every link in the plan, skills and README. `scripts/check_standards.py` downloads the official standards PDF and checks every code's text word for word (needs `pdftotext`).
 - `scripts/dry_run.py` prints three story days for a sample setup, following the daily skill's rules.

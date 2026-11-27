@@ -44,8 +44,8 @@
   "severity_levels": {
    "none": "nothing flagged",
    "low": "a fight, a threat or a monster told in passing, with nobody badly hurt on the page",
-   "medium": "a note for the grown-up first: a death, a killing, a cruel trick or a frightening punishment",
-   "high": "a note first, then the part waits for Read it; can be skipped with a one-line summary",
+   "medium": "a one-line heads-up for the grown-up first: a death, a killing, a cruel trick or a frightening punishment",
+   "high": "a full grown-up note first, then the part waits for Read it; can be skipped with a one-line summary",
    "no": "never shown; left out of the plan (none in this plan)"
   },
   "severity_counts": {
@@ -55,7 +55,7 @@
    "high": 8
   },
   "excluded": [],
-  "content_notes": "Omega Home Library skip-list pattern (approved by John Bianchi, Nov 26, 2026): a note before every medium and high part; high parts wait for Read it; families may skip high parts with a one-line summary; parts marked no never appear.",
+  "content_notes": "Omega Home Library skip-list pattern (approved by John Bianchi, Nov 26, 2026): a full grown-up note before every high part and a one-line heads-up before every medium part (John, Nov 26, 2026); high parts wait for Read it; families may skip high parts with a one-line summary; parts marked no never appear.",
   "review_method": "Every part was scanned for a list of violence, death and romance words, and then all 83 parts were read in full, line by line, with a recorded verdict for each in curation/full-read.tsv.",
   "standards_note": "Each reading supports practice toward the listed Common Core reading standards through the named activity. Not accredited, and not a replacement for any state requirement. Text is in plans/standards.json.",
   "activities": {
@@ -530,6 +530,7 @@
    "content": {
     "severity": "none",
     "note": null,
+    "heads_up": null,
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -556,6 +557,7 @@
    "content": {
     "severity": "low",
     "note": null,
+    "heads_up": null,
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -584,6 +586,7 @@
    "content": {
     "severity": "low",
     "note": null,
+    "heads_up": null,
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -612,6 +615,7 @@
    "content": {
     "severity": "low",
     "note": null,
+    "heads_up": null,
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -639,7 +643,8 @@
    "story_ends": true,
    "content": {
     "severity": "medium",
-    "note": "Prometheus is chained to a mountain peak, and eagles tear at him with their claws for ages until Hercules sets him free.",
+    "note": null,
+    "heads_up": "Prometheus is chained to a mountain, and eagles tear at him until Hercules frees him.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -665,7 +670,8 @@
    "story_ends": true,
    "content": {
     "severity": "medium",
-    "note": "Jupiter sends a great flood, and everyone in the world drowns except one man and one woman.",
+    "note": null,
+    "heads_up": "A great flood drowns everyone in the world except one man and one woman.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -691,7 +697,8 @@
    "story_ends": false,
    "content": {
     "severity": "medium",
-    "note": "Jupiter, who is married to Juno, keeps visiting Io, and jealous Juno takes her anger out on Io. Mercury lulls the hundred-eyed watchman Argus to sleep and cuts off his head.",
+    "note": null,
+    "heads_up": "Jealous Juno punishes Io, and Mercury cuts off the head of the watchman Argus.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -718,6 +725,7 @@
    "content": {
     "severity": "low",
     "note": null,
+    "heads_up": null,
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -747,6 +755,7 @@
    "content": {
     "severity": "low",
     "note": null,
+    "heads_up": null,
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -776,6 +785,7 @@
    "content": {
     "severity": "low",
     "note": null,
+    "heads_up": null,
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -803,7 +813,8 @@
    "story_ends": false,
    "content": {
     "severity": "medium",
-    "note": "Apollo chases Daphne, a shy girl who does not know who he is and is afraid of him, and she escapes only by being turned into a laurel tree. A good one to talk about.",
+    "note": null,
+    "heads_up": "Apollo chases a frightened girl, Daphne, who escapes by turning into a laurel tree.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -831,7 +842,8 @@
    "story_ends": false,
    "content": {
     "severity": "medium",
-    "note": "Apollo's crow wrongly tells him that his wife Coronis does not love him and that it saw a man, and Apollo shoots an arrow into the grove and kills Coronis by mistake.",
+    "note": null,
+    "heads_up": "Apollo kills his wife Coronis by mistake with an arrow after his crow tells him a false tale.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -859,7 +871,8 @@
    "story_ends": true,
    "content": {
     "severity": "medium",
-    "note": "Jupiter strikes down Aesculapius the healer, and Apollo kills the smiths who made the thunderbolts.",
+    "note": null,
+    "heads_up": "Jupiter strikes down the healer Aesculapius, and Apollo kills the smiths who made the thunderbolts.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -888,6 +901,7 @@
    "content": {
     "severity": "low",
     "note": null,
+    "heads_up": null,
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -916,7 +930,8 @@
    "story_ends": true,
    "content": {
     "severity": "medium",
-    "note": "Alcestis dies so that her husband may live. She is brought back to life at the end of the story.",
+    "note": null,
+    "heads_up": "Alcestis dies so that her husband may live, and is brought back to life at the end.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -945,7 +960,8 @@
    "story_ends": false,
    "content": {
     "severity": "medium",
-    "note": "A white bull, said to be Jupiter, carries the girl Europa away across the sea, and her family never sees her again. The storyteller wonders if sea robbers stole her.",
+    "note": null,
+    "heads_up": "A white bull carries the girl Europa away across the sea, and her family never sees her again.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -974,7 +990,8 @@
    "story_ends": true,
    "content": {
     "severity": "medium",
-    "note": "A dragon kills Cadmus's companions, and the armed men who spring from the dragon's teeth fight until most of them are dead.",
+    "note": null,
+    "heads_up": "A dragon kills Cadmus's friends, and the warriors grown from its teeth fight until most are dead.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -1002,7 +1019,8 @@
    "story_ends": false,
    "content": {
     "severity": "medium",
-    "note": "A king shuts his daughter in an underground prison of brass, then puts her and her baby son into a wooden chest and sets it adrift on the sea. They come safely to land.",
+    "note": null,
+    "heads_up": "A king locks up his daughter, then sets her and her baby adrift at sea in a chest; they reach land safely.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -1030,7 +1048,8 @@
    "story_ends": false,
    "content": {
     "severity": "medium",
-    "note": "A cruel king sends Perseus away on a deadly errand so that he can force Perseus's mother to marry him against her will.",
+    "note": null,
+    "heads_up": "A cruel king plans to force Perseus's mother to marry him against her will.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -1060,6 +1079,7 @@
    "content": {
     "severity": "low",
     "note": null,
+    "heads_up": null,
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -1088,7 +1108,8 @@
    "story_ends": false,
    "content": {
     "severity": "medium",
-    "note": "Perseus cuts off the Gorgon Medusa's head, and a princess is chained to a rock to be eaten by a sea beast before he saves her.",
+    "note": null,
+    "heads_up": "Perseus cuts off Medusa's head and saves a princess chained to a rock for a sea beast.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -1117,7 +1138,8 @@
    "story_ends": true,
    "content": {
     "severity": "medium",
-    "note": "A king draws his sword on Perseus and is turned to stone, and Perseus's grandfather is killed by accident when a thrown quoit strikes him.",
+    "note": null,
+    "heads_up": "A king is turned to stone, and Perseus kills his grandfather by accident with a thrown quoit.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -1145,7 +1167,8 @@
    "story_ends": false,
    "content": {
     "severity": "medium",
-    "note": "A king who wanted a son says a girl is good for nothing and leaves his newborn daughter on a mountain to die. A mother bear cares for her, and hunters later catch her and raise her. A good one to talk about.",
+    "note": null,
+    "heads_up": "A king who wanted a son leaves his newborn daughter on a mountain to die, and a mother bear saves her.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -1174,6 +1197,7 @@
    "content": {
     "severity": "low",
     "note": null,
+    "heads_up": null,
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -1201,7 +1225,8 @@
    "story_ends": false,
    "content": {
     "severity": "medium",
-    "note": "Angry Diana sends a huge wild boar that wrecks the farms, kills the sheep and kills many people.",
+    "note": null,
+    "heads_up": "A huge wild boar sent by Diana wrecks the farms and kills many people.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -1230,6 +1255,7 @@
    "content": {
     "severity": "high",
     "note": "The boar tears a hunter to pieces. Meleager's two uncles die in a drunken fight after mocking Atalanta, his mother burns the magic brand in her grief and he dies, and then she is found dead.",
+    "heads_up": null,
     "skip_summary": "Meleager quarrels with his uncles after the hunt, and his life ends when his mother burns the magic brand."
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -1257,7 +1283,8 @@
    "story_ends": true,
    "content": {
     "severity": "medium",
-    "note": "Atalanta's suitors must race her, and each one who loses is put to death. Many do lose.",
+    "note": null,
+    "heads_up": "Each suitor who loses a race to Atalanta is put to death, and many lose.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -1286,6 +1313,7 @@
    "content": {
     "severity": "low",
     "note": null,
+    "heads_up": null,
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -1314,6 +1342,7 @@
    "content": {
     "severity": "none",
     "note": null,
+    "heads_up": null,
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -1342,6 +1371,7 @@
    "content": {
     "severity": "low",
     "note": null,
+    "heads_up": null,
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -1370,6 +1400,7 @@
    "content": {
     "severity": "none",
     "note": null,
+    "heads_up": null,
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -1398,6 +1429,7 @@
    "content": {
     "severity": "high",
     "note": "Theseus kills two robbers: Club-carrier, who beat travelers to death, and Pine-bender, who tied travelers to two bent pine trees and let them spring apart. Theseus does the same to Pine-bender.",
+    "heads_up": null,
     "skip_summary": "On the road to Athens, Theseus defeats two cruel robbers who had been attacking travelers."
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -1423,7 +1455,8 @@
    "story_ends": false,
    "content": {
     "severity": "medium",
-    "note": "The robber Sciron kicks travelers off a cliff to be eaten by his giant turtle, and Theseus throws him off the same cliff.",
+    "note": null,
+    "heads_up": "The robber Sciron kicks travelers off a cliff, and Theseus throws him off the same cliff.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -1451,7 +1484,8 @@
    "story_ends": false,
    "content": {
     "severity": "medium",
-    "note": "King Cercyon crushes the life out of every stranger he beats at wrestling, until Theseus wrestles him.",
+    "note": null,
+    "heads_up": "King Cercyon crushes the strangers he wrestles, until Theseus beats him.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -1480,6 +1514,7 @@
    "content": {
     "severity": "high",
     "note": "Procrustes stretches or cuts off the legs of the travelers he fastens to his iron bed, and keeps a captured girl as his slave. Theseus fastens him in his own bed and leaves him to die.",
+    "heads_up": null,
     "skip_summary": "Theseus stops Procrustes, a cruel innkeeper who harmed travelers, and frees the girl he held captive."
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -1505,7 +1540,8 @@
    "story_ends": true,
    "content": {
     "severity": "medium",
-    "note": "The witch Medea plots to poison Theseus, and his cousins who lie in ambush for him are all killed in the fight.",
+    "note": null,
+    "heads_up": "Medea tries to poison Theseus, and the cousins who ambush him are killed.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -1534,7 +1570,8 @@
    "story_ends": false,
    "content": {
     "severity": "medium",
-    "note": "Daedalus, jealous of his clever nephew Perdix, sends him out on a high scaffold and knocks him off, and Athena saves the boy by turning him into a partridge. The Minotaur is a monster that eats people.",
+    "note": null,
+    "heads_up": "Daedalus pushes his nephew off a high scaffold, and Athena turns the boy into a partridge.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -1562,7 +1599,8 @@
    "story_ends": true,
    "content": {
     "severity": "medium",
-    "note": "Icarus flies too near the sun, falls into the sea and drowns.",
+    "note": null,
+    "heads_up": "Icarus flies too near the sun, falls into the sea and drowns.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -1590,7 +1628,8 @@
    "story_ends": false,
    "content": {
     "severity": "medium",
-    "note": "Athens must send seven youths and seven maidens every year to be eaten by the Minotaur.",
+    "note": null,
+    "heads_up": "Athens must send young people to Crete each year to be eaten by the Minotaur.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -1619,7 +1658,8 @@
    "story_ends": false,
    "content": {
     "severity": "medium",
-    "note": "The young people are sent to Crete to be fed to the Minotaur, and Theseus goes with them.",
+    "note": null,
+    "heads_up": "Young people are sent to be fed to the Minotaur, and Theseus goes with them.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -1647,7 +1687,8 @@
    "story_ends": true,
    "content": {
     "severity": "medium",
-    "note": "Theseus kills the Minotaur. His father, seeing the black sail, believes Theseus is dead, faints, falls into the sea and drowns.",
+    "note": null,
+    "heads_up": "Theseus kills the Minotaur, and his father, thinking him dead, falls into the sea and drowns.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/1/1/5/8/11582/11582-0.txt",
@@ -1673,7 +1714,8 @@
    "story_ends": false,
    "content": {
     "severity": "medium",
-    "note": "Odin and his brothers kill the giant Ymir, and the world is made from his body: his blood becomes the sea, his bones the mountains and his skull the sky.",
+    "note": null,
+    "heads_up": "The gods kill the giant Ymir and make the world from his body.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -1700,6 +1742,7 @@
    "content": {
     "severity": "low",
     "note": null,
+    "heads_up": null,
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -1727,6 +1770,7 @@
    "content": {
     "severity": "none",
     "note": null,
+    "heads_up": null,
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -1752,7 +1796,8 @@
    "story_ends": true,
    "content": {
     "severity": "medium",
-    "note": "Odin leaves one of his eyes in Mimer's well, and later Mimer's head is cut off and sent to Odin.",
+    "note": null,
+    "heads_up": "Odin gives up an eye for wisdom, and later Mimer's head is cut off.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -1780,6 +1825,7 @@
    "content": {
     "severity": "high",
     "note": "Two dwarfs kill the poet Kvasir to make a magic drink from his blood, then drown a giant and drop a millstone on his wife's head. Odin tricks nine farm workers into killing each other with their scythes.",
+    "heads_up": null,
     "skip_summary": "Two wicked dwarfs steal the gift of poetry and trade it to a giant to save their own lives."
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -1805,7 +1851,8 @@
    "story_ends": true,
    "content": {
     "severity": "medium",
-    "note": "Odin wins the magic mead by kissing and charming Gunnlod, a lonely girl her father keeps shut in a cave, then drains every drop and leaves her. A good one to talk about.",
+    "note": null,
+    "heads_up": "Odin charms a lonely girl, Gunnlod, to win the magic mead, then leaves her.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -1833,6 +1880,7 @@
    "content": {
     "severity": "low",
     "note": null,
+    "heads_up": null,
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -1858,7 +1906,8 @@
    "story_ends": true,
    "content": {
     "severity": "medium",
-    "note": "Thor kills the giant builder with his hammer.",
+    "note": null,
+    "heads_up": "Thor kills the giant builder with his hammer.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -1886,6 +1935,7 @@
    "content": {
     "severity": "low",
     "note": null,
+    "heads_up": null,
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -1911,7 +1961,8 @@
    "story_ends": false,
    "content": {
     "severity": "medium",
-    "note": "Loki tricks Idun into leaving Asgard so that a giant in eagle form can carry her off. The storyteller also says \"All girls like secrets,\" an old-fashioned line worth a word.",
+    "note": null,
+    "heads_up": "Loki tricks Idun so that a giant can carry her off, and the book says \"All girls like secrets.\"",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -1937,7 +1988,8 @@
    "story_ends": true,
    "content": {
     "severity": "medium",
-    "note": "The gods threaten Loki with torture and death, and the giant Thiasse falls into a wall of fire and is killed.",
+    "note": null,
+    "heads_up": "The gods threaten Loki with torture, and the giant Thiasse dies in a wall of fire.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -1965,6 +2017,7 @@
    "content": {
     "severity": "low",
     "note": null,
+    "heads_up": null,
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -1991,6 +2044,7 @@
    "content": {
     "severity": "low",
     "note": null,
+    "heads_up": null,
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -2018,6 +2072,7 @@
    "content": {
     "severity": "low",
     "note": null,
+    "heads_up": null,
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -2044,6 +2099,7 @@
    "content": {
     "severity": "low",
     "note": null,
+    "heads_up": null,
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -2069,7 +2125,8 @@
    "story_ends": true,
    "content": {
     "severity": "medium",
-    "note": "The dwarf Brock wins a bet for Loki's head and, unable to take it, sews Loki's lips shut instead.",
+    "note": null,
+    "heads_up": "A dwarf sews Loki's lips shut.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -2096,7 +2153,8 @@
    "story_ends": false,
    "content": {
     "severity": "medium",
-    "note": "Loki's children are hunted down and sent away, and the story says the evil in them made them ugly. Hela is called half black and half white and strange to look at; the story also calls her half shadow and half light.",
+    "note": null,
+    "heads_up": "Loki's children are hunted down and sent away, and the book links ugliness with evil.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -2122,7 +2180,8 @@
    "story_ends": true,
    "content": {
     "severity": "medium",
-    "note": "The god Tyr loses his right hand to the wolf Fenrir.",
+    "note": null,
+    "heads_up": "The god Tyr loses his right hand to the wolf Fenrir.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -2150,6 +2209,7 @@
    "content": {
     "severity": "none",
     "note": null,
+    "heads_up": null,
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -2176,6 +2236,7 @@
    "content": {
     "severity": "low",
     "note": null,
+    "heads_up": null,
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -2201,7 +2262,8 @@
    "story_ends": true,
    "content": {
     "severity": "medium",
-    "note": "Thor kills the giant Thrym and his whole household with his hammer.",
+    "note": null,
+    "heads_up": "Thor kills the giant Thrym and his whole household.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -2229,6 +2291,7 @@
    "content": {
     "severity": "none",
     "note": null,
+    "heads_up": null,
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -2255,6 +2318,7 @@
    "content": {
     "severity": "high",
     "note": "Skirnir threatens Gerd with a sword, a curse and a life of misery until she agrees to marry Frey, and the story ends by saying a girl can be happier when she does not get her own way. A good one to talk about.",
+    "heads_up": null,
     "skip_summary": "Frey's servant Skirnir rides to Giant Land, and in the end Gerd agrees to marry Frey."
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -2281,7 +2345,8 @@
    "story_ends": false,
    "content": {
     "severity": "medium",
-    "note": "Thor nearly destroys a poor family because their son broke a goat's bone, then takes the son and daughter away to be his servants.",
+    "note": null,
+    "heads_up": "Thor nearly destroys a poor family over a goat bone and takes their two children as servants.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -2307,7 +2372,8 @@
    "story_ends": false,
    "content": {
     "severity": "medium",
-    "note": "Thor strikes a sleeping giant on the head with his hammer, meaning to kill him. It turns out to be a trick.",
+    "note": null,
+    "heads_up": "Thor strikes a sleeping giant with his hammer to kill him, but it is a trick.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -2334,6 +2400,7 @@
    "content": {
     "severity": "low",
     "note": null,
+    "heads_up": null,
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -2360,6 +2427,7 @@
    "content": {
     "severity": "low",
     "note": null,
+    "heads_up": null,
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -2387,6 +2455,7 @@
    "content": {
     "severity": "low",
     "note": null,
+    "heads_up": null,
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -2413,6 +2482,7 @@
    "content": {
     "severity": "low",
     "note": null,
+    "heads_up": null,
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -2438,7 +2508,8 @@
    "story_ends": true,
    "content": {
     "severity": "medium",
-    "note": "Thor's hammer crushes the heads of the giants chasing him, among them Hymir, who is Tyr's own father, and Hymir's mother.",
+    "note": null,
+    "heads_up": "Thor's hammer kills the giants chasing him, among them Tyr's father and grandmother.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -2465,7 +2536,8 @@
    "story_ends": false,
    "content": {
     "severity": "medium",
-    "note": "The giant Hrungnir gets drunk in Asgard, rages, and threatens to kill the gods and carry off Freia and Sif.",
+    "note": null,
+    "heads_up": "A drunk giant rages in Asgard and threatens to carry off Freia and Sif.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -2491,7 +2563,8 @@
    "story_ends": false,
    "content": {
     "severity": "medium",
-    "note": "Thor's hammer crushes the giant Hrungnir's skull.",
+    "note": null,
+    "heads_up": "Thor's hammer crushes the giant Hrungnir's skull.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -2518,6 +2591,7 @@
    "content": {
     "severity": "low",
     "note": null,
+    "heads_up": null,
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -2545,6 +2619,7 @@
    "content": {
     "severity": "low",
     "note": null,
+    "heads_up": null,
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -2570,7 +2645,8 @@
    "story_ends": false,
    "content": {
     "severity": "medium",
-    "note": "A giant locks Loki in a chest for three months without food, and Loki agrees to lead Thor into a trap. A kind giantess calls the giant's daughters \"hussies,\" an old, rude word for girls.",
+    "note": null,
+    "heads_up": "Loki is starved in a chest and agrees to trap Thor, and two girls are called \"hussies.\"",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -2596,7 +2672,8 @@
    "story_ends": true,
    "content": {
     "severity": "medium",
-    "note": "Thor breaks the backs of the giant's two daughters and kills the giant Geirrod and his family.",
+    "note": null,
+    "heads_up": "Thor kills the giant Geirrod, his two daughters and his family.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -2624,6 +2701,7 @@
    "content": {
     "severity": "low",
     "note": null,
+    "heads_up": null,
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -2650,6 +2728,7 @@
    "content": {
     "severity": "high",
     "note": "Loki tricks Balder's blind brother into throwing a mistletoe arrow, and Balder, the best loved of the gods, is killed.",
+    "heads_up": null,
     "skip_summary": "Loki's trick brings about the death of Balder, the best loved of the gods."
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -2676,6 +2755,7 @@
    "content": {
     "severity": "high",
     "note": "The gods grieve for Balder; his wife Nanna dies of grief, and both are burned on his funeral ship with his horse.",
+    "heads_up": null,
     "skip_summary": "The gods grieve for Balder and send him away on his burning funeral ship."
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -2702,7 +2782,8 @@
    "story_ends": false,
    "content": {
     "severity": "medium",
-    "note": "Loki, disguised as an old woman, refuses to weep, so Balder cannot come back from the land of the dead. Hela is described as half black and half white, with a joke that it was not sunburn. Worth a word about judging people by how they look.",
+    "note": null,
+    "heads_up": "Loki stops Balder's return from the dead, and the book jokes about Hela's half-black skin.",
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -2729,6 +2810,7 @@
    "content": {
     "severity": "low",
     "note": null,
+    "heads_up": null,
     "skip_summary": null
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",
@@ -2755,6 +2837,7 @@
    "content": {
     "severity": "high",
     "note": "Loki is caught and bound on sharp stones in a cave, where a serpent drips burning poison onto his face.",
+    "heads_up": null,
     "skip_summary": "Loki is caught at last and imprisoned in a cave under the earth for his wicked deeds."
    },
    "source": "https://gutenberg.pglaf.org/4/4/6/2/44622/44622-0.txt",

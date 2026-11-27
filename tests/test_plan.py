@@ -56,15 +56,20 @@ LEVELS = {"none", "low", "medium", "high"}
 for p in P:
     c = p["content"]; i = p["id"]
     check(i + " severity", c["severity"] in LEVELS, c["severity"])
-    if c["severity"] in ("medium", "high"):
-        check(i + " note before medium and high", bool(c["note"]) and len(c["note"]) < 300, c["note"])
+    if c["severity"] == "high":
+        check(i + " full note before high", bool(c["note"]) and len(c["note"]) < 300, c["note"])
     else:
-        check(i + " no note for none and low", c["note"] is None, c["note"])
+        check(i + " full note only for high", c["note"] is None, c["note"])
+    if c["severity"] == "medium":
+        h = c["heads_up"] or ""
+        check(i + " one-line heads-up before medium", 0 < len(h) <= 120 and "\n" not in h and h.endswith((".", ".\"")), h)
+    else:
+        check(i + " heads-up only for medium", c["heads_up"] is None, c["heads_up"])
     if c["severity"] == "high":
         check(i + " skip summary", bool(c["skip_summary"]) and len(c["skip_summary"]) < 160, c["skip_summary"])
     else:
         check(i + " skip summary only for high", c["skip_summary"] is None)
-    for s in (c["note"] or "", c["skip_summary"] or ""):
+    for s in (c["note"] or "", c["heads_up"] or "", c["skip_summary"] or ""):
         check(i + " no em dash in our words", "\u2014" not in s and "--" not in s, s)
     check(i + " standards known", set(p["standards"]) <= {s["code"] for s in std["standards"]}, p["standards"])
 check("no part excluded silently", plan["meta"]["excluded"] == [])

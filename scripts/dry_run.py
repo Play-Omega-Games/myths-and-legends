@@ -46,7 +46,9 @@ def deliver(p, date, first):
     pp = "" if p["parts"] == 1 else ", part %d of %d" % (p["part"], p["parts"])
     say("[msg] %s%s%s (about %d minutes)" % (head, p["story"], pp, p["minutes"]))
     sev = p["content"]["severity"]
-    if sev in ("medium", "high"):
+    if sev == "medium":
+        say("[msg] Heads-up for the grown-up: " + p["content"]["heads_up"])
+    if sev == "high":
         say("[msg] For the grown-up, before you read: " + p["content"]["note"])
     if sev == "high":
         say("[buttons] Read it | Skip today"); say("[owner taps] Read it")
