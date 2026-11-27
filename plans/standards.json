@@ -1,0 +1,56 @@
+{
+ "meta": {
+  "verified": "2026-11-26",
+  "wording": "supports practice toward",
+  "activities": {
+   "tellBack": "Tell it back: after each reading the child retells the part in their own words, then answers the lesson question when a story ends",
+   "theme": "Ages 11 to 12: when a story ends, name what the story seems to say and find the details that show it, then sum the story up in two or three sentences",
+   "compare": "Taking turns path, ages 9 and up: after a Norse story that follows a Greek one, compare the two (a quest, a trick, a monster, good against evil)"
+  },
+  "note": "Code text copied word for word from the official document named in source. Not accredited, and not a replacement for any state requirement.",
+  "attribution": "© Copyright 2010. National Governors Association Center for Best Practices and Council of Chief State School Officers. All rights reserved.",
+  "license": "Common Core State Standards public license (attribution required, quoted for reference)"
+ },
+ "standards": [
+  {
+   "code": "RL.2.2",
+   "framework": "CCSS-ELA",
+   "grade": "2",
+   "ages": "7 to 8",
+   "printed_page": 11,
+   "activity": "tellBack",
+   "text": "Recount stories, including fables and folktales from diverse cultures, and determine their central message, lesson, or moral.",
+   "source": "https://www.cde.ca.gov/be/st/ss/documents/finalelaccssstandards.pdf"
+  },
+  {
+   "code": "RL.3.2",
+   "framework": "CCSS-ELA",
+   "grade": "3",
+   "ages": "9 to 10",
+   "printed_page": 12,
+   "activity": "tellBack",
+   "text": "Recount stories, including fables, folktales, and myths from diverse cultures; determine the central message, lesson, or moral and explain how it is conveyed through key details in the text.",
+   "source": "https://www.cde.ca.gov/be/st/ss/documents/finalelaccssstandards.pdf"
+  },
+  {
+   "code": "RL.5.2",
+   "framework": "CCSS-ELA",
+   "grade": "5",
+   "ages": "11 to 12",
+   "printed_page": 12,
+   "activity": "theme",
+   "text": "Determine a theme of a story, drama, or poem from details in the text, including how characters in a story or drama respond to challenges or how the speaker in a poem reflects upon a topic; summarize the text.",
+   "source": "https://www.cde.ca.gov/be/st/ss/documents/finalelaccssstandards.pdf"
+  },
+  {
+   "code": "RL.4.9",
+   "framework": "CCSS-ELA",
+   "grade": "4",
+   "ages": "9 to 12, taking turns path",
+   "printed_page": 13,
+   "activity": "compare",
+   "text": "Compare and contrast the treatment of similar themes and topics (e.g., opposition of good and evil) and patterns of events (e.g., the quest) in stories, myths, and traditional literature from different cultures.",
+   "source": "https://www.cde.ca.gov/be/st/ss/documents/finalelaccssstandards.pdf"
+  }
+ ]
+}
