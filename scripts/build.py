@@ -135,7 +135,7 @@ def build():
             },
             "severity_counts": counts, "excluded": [],
             "content_notes": "Omega Home Library skip-list pattern (approved by John Bianchi, Nov 26, 2026): a note before every medium and high part; high parts wait for Read it; families may skip high parts with a one-line summary; parts marked no never appear.",
-            "review_method": "Every part was scanned for a list of violence, death and romance words, and every flagged paragraph was read in full, along with the key scenes around it. Not every word of both books was read line by line.",
+            "review_method": "Every part was scanned for a list of violence, death and romance words, and then all 83 parts were read in full, line by line, with a recorded verdict for each in curation/full-read.tsv.",
             "standards_note": "Each reading supports practice toward the listed Common Core reading standards through the named activity. Not accredited, and not a replacement for any state requirement. Text is in plans/standards.json.",
             "activities": ACTIVITIES,
             "next_shelf": [

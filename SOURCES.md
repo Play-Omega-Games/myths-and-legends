@@ -29,11 +29,10 @@ Grown-up notes, skip summaries, tell-back and story-end questions, the parts spl
 ## Content review method
 
 1. scripts/scan.py lists every paragraph with a word worth a second look (killing, death, blood, drowning, poison, torture, slavery, weddings and kisses, and similar). 131 Greek and 146 Norse paragraphs were flagged (scan/flags-*.txt).
-2. Every flagged paragraph was read in full, with the scenes around it where the call depended on context, and the books were also checked for dated or hurtful words about groups of people (none found that needed a note; one mild old insult, "hussies", is spoken by a giantess in In the Giant's House).
-3. Each part got a level: none 12, low 31, medium 33, high 7. Medium and high parts carry a factual note checked against the text; high parts also carry a one-line summary for skipping. No part is left out.
-4. Honest limit: not every word of both books was read line by line. A family who finds something that needs a note can reply in chat, and Omega Games can add it.
+2. Then all 83 parts were read in full, line by line, start to finish (2026-11-26), looking especially for violence, abduction, cruelty, adult themes, and dated or hurtful words that a keyword scan would miss. Every part has a recorded verdict in curation/full-read.tsv: 56 confirmed, 12 with a corrected or fuller note, 15 raised. Old-fashioned lines that deserve a word now have a note: "hussies" in In the Giant's House, "All girls like secrets" in The Magic Apples, a king who says a girl is good for nothing in The Story of Atalanta, and Hela described as half black and half white. The full read also found that the last part of each book carried Project Gutenberg back matter (a transcriber's note and an "End of" line); it is now cut, and a test checks that no part contains it.
+3. Each part got a level: none 6, low 27, medium 42, high 8 (before the full read: none 12, low 31, medium 33, high 7). Medium and high parts carry a factual note checked against the text; high parts also carry a one-line summary for skipping. No part is left out.
 
-The 7 high parts: The Story of Atalanta 4 of 5 (Meleager's death and his mother's), The Adventures of Theseus 3 of 7 (the Pine-bender), 6 of 7 (Procrustes), Kvasir's Blood 1 of 2 (murders by two dwarfs), Balder and the Mistletoe 2 and 3 of 3 (Balder's death, Nanna's death and the funeral fire), The Punishment of Loki 3 of 3 (Loki bound and tortured).
+The 8 high parts: The Story of Atalanta 4 of 5 (Meleager's death and his mother's), The Adventures of Theseus 3 of 7 (the Pine-bender), 6 of 7 (Procrustes), Kvasir's Blood 1 of 2 (murders by two dwarfs), The Giantess Who Would Not 2 of 2 (Gerd threatened until she agrees to marry), Balder and the Mistletoe 2 and 3 of 3 (Balder's death, Nanna's death and the funeral fire), The Punishment of Loki 3 of 3 (Loki bound and tortured).
 
 ## Held back, and why
 

@@ -68,6 +68,15 @@ for p in P:
         check(i + " no em dash in our words", "\u2014" not in s and "--" not in s, s)
     check(i + " standards known", set(p["standards"]) <= {s["code"] for s in std["standards"]}, p["standards"])
 check("no part excluded silently", plan["meta"]["excluded"] == [])
+# every part was read in full: curation/full-read.tsv lists each part once, and its "after" matches the plan
+fr = [l.split("|") for l in (ROOT / "curation" / "full-read.tsv").read_text(encoding="utf-8").splitlines() if l and not l.startswith("#")]
+check("full read lists every part once", sorted(r[0] for r in fr) == sorted(byid) and len(fr) == 83, len(fr))
+for r in fr:
+    check(r[0] + " full read verdict", len(r) == 5 and r[4] in ("confirmed", "note revised", "raised"), r)
+    if r[0] in byid:
+        check(r[0] + " full read matches the plan", byid[r[0]]["content"]["severity"] == r[3], (r[3], byid[r[0]]["content"]["severity"]))
+for p in P:
+    check(p["id"] + " no Gutenberg back matter", "Project Gutenberg" not in p["text"] and "Transcriber" not in p["text"])
 # standards text against the official PDF text (standards-src/raw.txt from pdftotext -raw), when present
 raw = ROOT / "standards-src" / "raw.txt"
 if raw.exists():

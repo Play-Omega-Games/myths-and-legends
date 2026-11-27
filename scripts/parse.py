@@ -1,7 +1,8 @@
 """Split the two source books into stories, sections and paragraphs, word for word.
 - Old Greek Stories (James Baldwin, 1895), Project Gutenberg #11582
 - In the Days of Giants (Abbie Farwell Brown, 1902), Project Gutenberg #44622
-Only [Illustration] blocks and italic underscores are dropped; every other character is the book's."""
+Only [Illustration] blocks, italic underscores and the Gutenberg back matter after the last story
+(transcriber's notes and the "End of ... Project Gutenberg" line) are dropped; every other character is the book's."""
 import re, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BOOKS = {
@@ -24,6 +25,10 @@ def load(key):
     t = (ROOT / "src" / BOOKS[key]["file"]).read_text(encoding="utf-8").replace("\r\n", "\n")
     a = t.index("*** START OF"); a = t.index("\n", a) + 1
     b = t.index("*** END OF")
+    # the book ends before any transcriber's notes or the "End of ... Project Gutenberg" line
+    back = [m.start() for m in re.finditer(r"^(Transcriber's Notes:|End of (the )?Project Gutenberg)", t[:b], re.M)]
+    if back:
+        b = min(back)
     return t[a:b]
 
 def strip_illustrations(lines):

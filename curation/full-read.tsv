@@ -1,0 +1,85 @@
+# Full line-by-line read of every part, 2026-11-26. id|title|before|after|verdict
+# verdict: confirmed = severity and note kept; note revised = same severity, note corrected or widened; raised = severity raised
+greek-01-1|Jupiter and His Mighty Company 1/1|none|none|confirmed
+greek-02-1|The Golden Age 1/1|low|low|confirmed
+greek-03-1|The Story of Prometheus 1/3|low|low|confirmed
+greek-03-2|The Story of Prometheus 2/3|low|low|confirmed
+greek-03-3|The Story of Prometheus 3/3|medium|medium|confirmed
+greek-04-1|The Flood 1/1|medium|medium|confirmed
+greek-05-1|The Story of Io 1/2|medium|medium|note revised
+greek-05-2|The Story of Io 2/2|low|low|confirmed
+greek-06-1|The Wonderful Weaver 1/1|low|low|confirmed
+greek-07-1|The Lord of the Silver Bow 1/4|low|low|confirmed
+greek-07-2|The Lord of the Silver Bow 2/4|low|medium|raised
+greek-07-3|The Lord of the Silver Bow 3/4|medium|medium|note revised
+greek-07-4|The Lord of the Silver Bow 4/4|medium|medium|confirmed
+greek-08-1|Admetus and Alcestis 1/2|low|low|confirmed
+greek-08-2|Admetus and Alcestis 2/2|medium|medium|confirmed
+greek-09-1|Cadmus and Europa 1/2|low|medium|raised
+greek-09-2|Cadmus and Europa 2/2|medium|medium|confirmed
+greek-10-1|The Quest of Medusa's Head 1/5|medium|medium|note revised
+greek-10-2|The Quest of Medusa's Head 2/5|low|medium|raised
+greek-10-3|The Quest of Medusa's Head 3/5|none|low|raised
+greek-10-4|The Quest of Medusa's Head 4/5|medium|medium|confirmed
+greek-10-5|The Quest of Medusa's Head 5/5|medium|medium|confirmed
+greek-11-1|The Story of Atalanta 1/5|medium|medium|note revised
+greek-11-2|The Story of Atalanta 2/5|low|low|confirmed
+greek-11-3|The Story of Atalanta 3/5|medium|medium|note revised
+greek-11-4|The Story of Atalanta 4/5|high|high|note revised
+greek-11-5|The Story of Atalanta 5/5|medium|medium|confirmed
+greek-12-1|The Horse and the Olive 1/2|low|low|confirmed
+greek-12-2|The Horse and the Olive 2/2|none|none|confirmed
+greek-13-1|The Adventures of Theseus 1/7|low|low|confirmed
+greek-13-2|The Adventures of Theseus 2/7|none|none|confirmed
+greek-13-3|The Adventures of Theseus 3/7|high|high|note revised
+greek-13-4|The Adventures of Theseus 4/7|medium|medium|note revised
+greek-13-5|The Adventures of Theseus 5/7|medium|medium|confirmed
+greek-13-6|The Adventures of Theseus 6/7|high|high|note revised
+greek-13-7|The Adventures of Theseus 7/7|medium|medium|confirmed
+greek-14-1|The Wonderful Artisan 1/2|medium|medium|confirmed
+greek-14-2|The Wonderful Artisan 2/2|medium|medium|confirmed
+greek-15-1|The Cruel Tribute 1/3|medium|medium|confirmed
+greek-15-2|The Cruel Tribute 2/3|medium|medium|confirmed
+greek-15-3|The Cruel Tribute 3/3|medium|medium|note revised
+norse-01-1|The Beginning of Things 1/2|medium|medium|confirmed
+norse-01-2|The Beginning of Things 2/2|none|low|raised
+norse-02-1|How Odin Lost His Eye 1/2|none|none|confirmed
+norse-02-2|How Odin Lost His Eye 2/2|medium|medium|confirmed
+norse-03-1|Kvasir's Blood 1/2|high|high|note revised
+norse-03-2|Kvasir's Blood 2/2|low|medium|raised
+norse-04-1|The Giant Builder 1/2|low|low|confirmed
+norse-04-2|The Giant Builder 2/2|medium|medium|confirmed
+norse-05-1|The Magic Apples 1/3|low|low|confirmed
+norse-05-2|The Magic Apples 2/3|none|medium|raised
+norse-05-3|The Magic Apples 3/3|medium|medium|confirmed
+norse-06-1|Skadi's Choice 1/2|low|low|confirmed
+norse-06-2|Skadi's Choice 2/2|none|low|raised
+norse-07-1|The Dwarf's Gifts 1/3|low|low|confirmed
+norse-07-2|The Dwarf's Gifts 2/3|low|low|confirmed
+norse-07-3|The Dwarf's Gifts 3/3|medium|medium|confirmed
+norse-08-1|Loki's Children 1/2|low|medium|raised
+norse-08-2|Loki's Children 2/2|medium|medium|confirmed
+norse-09-1|The Quest of the Hammer 1/3|none|none|confirmed
+norse-09-2|The Quest of the Hammer 2/3|low|low|confirmed
+norse-09-3|The Quest of the Hammer 3/3|medium|medium|confirmed
+norse-10-1|The Giantess Who Would Not 1/2|none|none|confirmed
+norse-10-2|The Giantess Who Would Not 2/2|medium|high|raised
+norse-11-1|Thor's Visit to the Giants 1/4|low|medium|raised
+norse-11-2|Thor's Visit to the Giants 2/4|medium|medium|confirmed
+norse-11-3|Thor's Visit to the Giants 3/4|none|low|raised
+norse-11-4|Thor's Visit to the Giants 4/4|low|low|confirmed
+norse-12-1|Thor's Fishing 1/3|low|low|confirmed
+norse-12-2|Thor's Fishing 2/3|low|low|confirmed
+norse-12-3|Thor's Fishing 3/3|none|medium|raised
+norse-13-1|Thor's Duel 1/3|low|medium|raised
+norse-13-2|Thor's Duel 2/3|medium|medium|confirmed
+norse-13-3|Thor's Duel 3/3|low|low|confirmed
+norse-14-1|In the Giant's House 1/3|low|low|confirmed
+norse-14-2|In the Giant's House 2/3|low|medium|raised
+norse-14-3|In the Giant's House 3/3|medium|medium|confirmed
+norse-15-1|Balder and the Mistletoe 1/3|low|low|confirmed
+norse-15-2|Balder and the Mistletoe 2/3|high|high|confirmed
+norse-15-3|Balder and the Mistletoe 3/3|high|high|confirmed
+norse-16-1|The Punishment of Loki 1/3|medium|medium|note revised
+norse-16-2|The Punishment of Loki 2/3|low|low|confirmed
+norse-16-3|The Punishment of Loki 3/3|high|high|confirmed
