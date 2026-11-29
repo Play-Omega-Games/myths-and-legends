@@ -12,6 +12,7 @@ After each part the child tells it back, and when a story ends there is a questi
 ```
 python3 scripts/build.py --fetch
 python3 tests/test_plan.py
+python3 tests/test_skills.py   # needs the skills/ folder beside the plan; skips without it
 python3 scripts/check_links.py
 python3 scripts/check_standards.py
 ```
@@ -23,7 +24,8 @@ A bot loads `plans/myths-and-legends.json` and `plans/standards.json` from `http
 `meta`, `paths`, `orders` and `parts`.
 
 - `parts` (83): `id` (path, story number, part number), `path` (greek or norse), `book`, `story_no`, `story`, `part`, `parts`, `sections` (the book's own section headings in this part), `words`, `minutes` (words at 150 a minute, at least 5), `text`, `story_ends`, `content`, `source` and `standards`.
-- Parts are at most about 1,500 words and are split only at paragraph breaks, keeping the book's section headings in place.
+- Parts aim for at most 1,500 words and are split only at paragraph breaks, keeping the book's section headings in place. Two parts run a little over (the longest is 1,574 words, about 10 minutes); `meta.max_words` and `meta.minutes_range` give the true figures.
+- `meta.compare_book` names, for each order, the book whose story endings get the compare question (RL.4.9): Norse for Greek first and taking turns, Greek for Norse first. Every story end carries the RL.4.9 tag; it counts only when the question is asked.
 - `content`: `severity` (none, low, medium, high), `note` (a full note for grown-ups, shown before high parts), `heads_up` (one line for grown-ups, shown before medium parts) and, for high parts, `skip_summary`. No part is left out.
 - `orders`: `greek_first`, `norse_first` and `turns` (a whole Greek story, then a whole Norse story).
 - `standards`: Common Core reading codes the tell-back and story-end questions support practice toward. Text and the required copyright notice are in `plans/standards.json`. Not accredited, and not a replacement for any state requirement.

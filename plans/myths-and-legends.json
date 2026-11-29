@@ -40,7 +40,17 @@
    "norse_first": "All the Norse myths, then all the Greek myths",
    "turns": "Taking turns, a Greek story then a Norse story"
   },
-  "length": "one part, about 5 to 10 minutes read aloud (at most 1,500 words of story, split only at paragraph breaks)",
+  "length": "one part, about 5 to 10 minutes read aloud (parts aim for at most 1,500 words and split only at paragraph breaks; 2 parts run a little over, the longest 1,574 words)",
+  "max_words": 1574,
+  "minutes_range": [
+   5,
+   10
+  ],
+  "compare_book": {
+   "greek_first": "norse",
+   "turns": "norse",
+   "norse_first": "greek"
+  },
   "severity_levels": {
    "none": "nothing flagged",
    "low": "a fight, a threat or a monster told in passing, with nobody badly hurt on the page",
@@ -61,7 +71,7 @@
   "activities": {
    "tellBack": "Tell it back: after each reading the child retells the part in their own words, then answers the lesson question when a story ends",
    "theme": "Ages 11 to 12: when a story ends, name what the story seems to say and find the details that show it, then sum the story up in two or three sentences",
-   "compare": "Taking turns path, ages 9 and up: after a Norse story that follows a Greek one, compare the two (a quest, a trick, a monster, good against evil)"
+   "compare": "Ages 9 and up and a mix of ages, every order: when a story from the book met second ends, compare it with the most recent story finished from the other book (a quest, a trick, a monster, good against evil)"
   },
   "next_shelf": [
    {
@@ -537,7 +547,8 @@
    "standards": [
     "RL.2.2",
     "RL.3.2",
-    "RL.5.2"
+    "RL.5.2",
+    "RL.4.9"
    ]
   },
   {
@@ -564,7 +575,8 @@
    "standards": [
     "RL.2.2",
     "RL.3.2",
-    "RL.5.2"
+    "RL.5.2",
+    "RL.4.9"
    ]
   },
   {
@@ -651,7 +663,8 @@
    "standards": [
     "RL.2.2",
     "RL.3.2",
-    "RL.5.2"
+    "RL.5.2",
+    "RL.4.9"
    ]
   },
   {
@@ -678,7 +691,8 @@
    "standards": [
     "RL.2.2",
     "RL.3.2",
-    "RL.5.2"
+    "RL.5.2",
+    "RL.4.9"
    ]
   },
   {
@@ -732,7 +746,8 @@
    "standards": [
     "RL.2.2",
     "RL.3.2",
-    "RL.5.2"
+    "RL.5.2",
+    "RL.4.9"
    ]
   },
   {
@@ -762,7 +777,8 @@
    "standards": [
     "RL.2.2",
     "RL.3.2",
-    "RL.5.2"
+    "RL.5.2",
+    "RL.4.9"
    ]
   },
   {
@@ -879,7 +895,8 @@
    "standards": [
     "RL.2.2",
     "RL.3.2",
-    "RL.5.2"
+    "RL.5.2",
+    "RL.4.9"
    ]
   },
   {
@@ -938,7 +955,8 @@
    "standards": [
     "RL.2.2",
     "RL.3.2",
-    "RL.5.2"
+    "RL.5.2",
+    "RL.4.9"
    ]
   },
   {
@@ -998,7 +1016,8 @@
    "standards": [
     "RL.2.2",
     "RL.3.2",
-    "RL.5.2"
+    "RL.5.2",
+    "RL.4.9"
    ]
   },
   {
@@ -1146,7 +1165,8 @@
    "standards": [
     "RL.2.2",
     "RL.3.2",
-    "RL.5.2"
+    "RL.5.2",
+    "RL.4.9"
    ]
   },
   {
@@ -1291,7 +1311,8 @@
    "standards": [
     "RL.2.2",
     "RL.3.2",
-    "RL.5.2"
+    "RL.5.2",
+    "RL.4.9"
    ]
   },
   {
@@ -1349,7 +1370,8 @@
    "standards": [
     "RL.2.2",
     "RL.3.2",
-    "RL.5.2"
+    "RL.5.2",
+    "RL.4.9"
    ]
   },
   {
@@ -1548,7 +1570,8 @@
    "standards": [
     "RL.2.2",
     "RL.3.2",
-    "RL.5.2"
+    "RL.5.2",
+    "RL.4.9"
    ]
   },
   {
@@ -1607,7 +1630,8 @@
    "standards": [
     "RL.2.2",
     "RL.3.2",
-    "RL.5.2"
+    "RL.5.2",
+    "RL.4.9"
    ]
   },
   {
@@ -1695,7 +1719,8 @@
    "standards": [
     "RL.2.2",
     "RL.3.2",
-    "RL.5.2"
+    "RL.5.2",
+    "RL.4.9"
    ]
   },
   {

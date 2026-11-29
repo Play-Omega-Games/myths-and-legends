@@ -1,4 +1,4 @@
-"""Group sections and paragraphs into read-aloud parts of about 10 minutes (at most 1,500 words, split only at paragraph breaks)."""
+"""Group sections and paragraphs into read-aloud parts of about 10 minutes (aiming for at most 1,500 words, split only at paragraph breaks; a part can run a little over when a break falls late)."""
 import math
 from parse import parse, BOOKS
 MAX = 1500

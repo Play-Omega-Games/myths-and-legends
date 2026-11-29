@@ -29,13 +29,13 @@ STANDARDS = [
      "text": "Recount stories, including fables, folktales, and myths from diverse cultures; determine the central message, lesson, or moral and explain how it is conveyed through key details in the text."},
     {"code": "RL.5.2", "framework": "CCSS-ELA", "grade": "5", "ages": "11 to 12", "printed_page": 12, "activity": "theme",
      "text": "Determine a theme of a story, drama, or poem from details in the text, including how characters in a story or drama respond to challenges or how the speaker in a poem reflects upon a topic; summarize the text."},
-    {"code": "RL.4.9", "framework": "CCSS-ELA", "grade": "4", "ages": "9 to 12, taking turns path", "printed_page": 13, "activity": "compare",
+    {"code": "RL.4.9", "framework": "CCSS-ELA", "grade": "4", "ages": "9 to 12 and a mix of ages, every order (when the compare question is asked)", "printed_page": 13, "activity": "compare",
      "text": "Compare and contrast the treatment of similar themes and topics (e.g., opposition of good and evil) and patterns of events (e.g., the quest) in stories, myths, and traditional literature from different cultures."},
 ]
 ACTIVITIES = {
     "tellBack": "Tell it back: after each reading the child retells the part in their own words, then answers the lesson question when a story ends",
     "theme": "Ages 11 to 12: when a story ends, name what the story seems to say and find the details that show it, then sum the story up in two or three sentences",
-    "compare": "Taking turns path, ages 9 and up: after a Norse story that follows a Greek one, compare the two (a quest, a trick, a monster, good against evil)",
+    "compare": "Ages 9 and up and a mix of ages, every order: when a story from the book met second ends, compare it with the most recent story finished from the other book (a quest, a trick, a monster, good against evil)",
 }
 SMALL = {"a", "an", "and", "the", "of", "to", "in", "on", "at", "for"}
 
@@ -108,10 +108,11 @@ def build():
         if i < len(n_): alt += n_[i]
     paths["turns"] = alt
     orders = {"greek_first": paths["greek"] + paths["norse"], "norse_first": paths["norse"] + paths["greek"], "turns": alt}
+    # compare question (RL.4.9): at the end of every story from the book met second in the order,
+    # so it is reachable in every order. A story end in either book can carry it, depending on the order.
+    compare_book = {"greek_first": "norse", "turns": "norse", "norse_first": "greek"}
     for p in plan_parts:
-        pos = alt.index(p["id"])
-        prev = alt[pos - 1] if pos else None
-        if p["path"] == "norse" and p["story_ends"] and prev:
+        if p["story_ends"]:
             p["standards"] = p["standards"] + ["RL.4.9"]
     counts = {}
     for p in plan_parts:
@@ -127,7 +128,11 @@ def build():
             "paths": {"greek": "Greek myths: Old Greek Stories, in book order", "norse": "Norse myths: In the Days of Giants, in book order",
                       "turns": "Taking turns: a whole Greek story, then a whole Norse story"},
             "orders": {"greek_first": "All the Greek myths, then all the Norse myths", "norse_first": "All the Norse myths, then all the Greek myths", "turns": "Taking turns, a Greek story then a Norse story"},
-            "length": "one part, about 5 to 10 minutes read aloud (at most 1,500 words of story, split only at paragraph breaks)",
+            "length": "one part, about 5 to 10 minutes read aloud (parts aim for at most 1,500 words and split only at paragraph breaks; %d parts run a little over, the longest %s words)" % (
+                sum(1 for p in plan_parts if p["words"] > 1500), format(max(p["words"] for p in plan_parts), ",")),
+            "max_words": max(p["words"] for p in plan_parts),
+            "minutes_range": [min(p["minutes"] for p in plan_parts), max(p["minutes"] for p in plan_parts)],
+            "compare_book": compare_book,
             "severity_levels": {
                 "none": "nothing flagged",
                 "low": "a fight, a threat or a monster told in passing, with nobody badly hurt on the page",
