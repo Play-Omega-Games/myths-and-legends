@@ -94,6 +94,23 @@ for nx in plan["meta"]["next_shelf"]:
     check(nx["name"] + " next shelf link", nx["link"] is None or nx["link"].startswith("https://x.ai/bot/"), nx["link"])
 own = json.dumps(plan["meta"], ensure_ascii=False) + json.dumps(std, ensure_ascii=False)
 check("no em dash in meta or standards", "\u2014" not in own)
+# round 1: meta.length tells the truth, and the compare question (RL.4.9) is reachable in every order
+m = plan["meta"]
+check("meta.max_words is the true longest part", m["max_words"] == max(p["words"] for p in P))
+check("meta.length names the longest part", format(m["max_words"], ",") in m["length"])
+check("meta.minutes_range is true", m["minutes_range"] == [min(p["minutes"] for p in P), max(p["minutes"] for p in P)])
+for order, seq in plan["orders"].items():
+    second = m["compare_book"][order]; finished_other = []; asked = 0
+    for pid in seq:
+        q = byid[pid]
+        if q["story_ends"] and q["path"] != second:
+            finished_other.append(q["story"])
+        if q["story_ends"] and q["path"] == second:
+            check(order + " " + pid + " compare has a story from the other book to compare with", bool(finished_other))
+            check(order + " " + pid + " carries RL.4.9", "RL.4.9" in q["standards"])
+            asked += 1
+    check(order + " asks the compare question at every second-book story end", asked == (16 if second == "norse" else 15))
+check("RL.4.9 only on story ends", all(("RL.4.9" in p["standards"]) == p["story_ends"] for p in P))
 print("plan:", len(P), "parts,", plan["meta"]["severity_counts"])
 if fails:
     print("\n".join(" - " + f for f in fails)); print(len(fails), "FAILED of", n); sys.exit(1)
